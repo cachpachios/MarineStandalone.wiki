@@ -1,0 +1,1 @@
+Copyright MarineMC 2014 - [https://marinemc.org](https://marinemc.org)
