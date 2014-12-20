@@ -1,0 +1,1 @@
+If you'd rather look at the source for a plugin, then check out https://github.com/MarineMC as we'll publish a lot of plugins there
